@@ -1,0 +1,197 @@
+WARNING:tensorflow:From /home/xuke/lib/python3.7/site-packages/tensorflow_core/python/ops/math_grad.py:1375: where (from tensorflow.python.ops.array_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use tf.where in 2.0, which has the same broadcast rule as np.where
+WARNING:tensorflow:From /home/xuke/lib/python3.7/site-packages/tensorflow_core/python/ops/math_grad.py:1375: where (from tensorflow.python.ops.array_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use tf.where in 2.0, which has the same broadcast rule as np.where
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/differentPacketSize_pcapResnetPacket_18_256.py:221: The name tf.global_variables_initializer is deprecated. Please use tf.compat.v1.global_variables_initializer instead.
+
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/differentPacketSize_pcapResnetPacket_18_256.py:221: The name tf.global_variables_initializer is deprecated. Please use tf.compat.v1.global_variables_initializer instead.
+
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/differentPacketSize_pcapResnetPacket_18_256.py:169: The name tf.train.Saver is deprecated. Please use tf.compat.v1.train.Saver instead.
+
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/differentPacketSize_pcapResnetPacket_18_256.py:169: The name tf.train.Saver is deprecated. Please use tf.compat.v1.train.Saver instead.
+
+2024-08-27 00:57:01.342785: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcublas.so.10.0
+2024-08-27 00:57:01.633920: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcudnn.so.7
+2024-08-27 00:57:02.898659: W tensorflow/stream_executor/cuda/redzone_allocator.cc:312] Not found: ./bin/ptxas not found
+Relying on driver to perform ptx compilation. This message will be only logged once.
+Epoch 1 completed, average loss: 2.426973333632748, duration: 746.42 seconds
+Epoch 2 completed, average loss: 0.7665141796208046, duration: 809.18 seconds
+Epoch 3 completed, average loss: 0.5219325396224278, duration: 810.32 seconds
+Epoch 4 completed, average loss: 0.4310524508699986, duration: 810.07 seconds
+Epoch 5 completed, average loss: 0.3065857857326963, duration: 810.44 seconds
+Epoch 5, Intersection size: 12
+Epoch 6 completed, average loss: 0.2801896082099729, duration: 811.73 seconds
+Epoch 6, Intersection size: 14
+Epoch 7 completed, average loss: 0.23456803921289257, duration: 810.87 seconds
+Epoch 7, Intersection size: 15
+Epoch 8 completed, average loss: 0.17613180414645926, duration: 810.79 seconds
+Epoch 8, Intersection size: 16
+Epoch 9 completed, average loss: 0.1536961332367982, duration: 809.44 seconds
+Epoch 9, Intersection size: 17
+Epoch 10 completed, average loss: 0.15877955961052623, duration: 809.63 seconds
+Epoch 10, Intersection size: 16
+Epoch 11 completed, average loss: 0.13033995148955196, duration: 809.81 seconds
+Epoch 11, Intersection size: 16
+Epoch 12 completed, average loss: 0.11221092879176346, duration: 809.55 seconds
+Epoch 12, Intersection size: 17
+Epoch 13 completed, average loss: 0.10133879248762796, duration: 809.03 seconds
+Epoch 13, Intersection size: 16
+count >= 5 or model.earlyStop == True
+Total training time: 10469.60 seconds
+scaling_factor_value： [[-1.90047867e-04  4.03524552e-07 -4.19393473e-04 -1.00790046e-03
+   1.12176631e-05 -5.39780331e-07  9.96164526e-05  2.03339750e-05
+   4.20697592e-02  7.71839172e-02  7.69122094e-02 -4.72032204e-02
+   1.71003267e-02  2.83551693e-01  3.18958521e-01  1.67517275e-01
+   6.53389990e-02  1.73267305e-01 -9.50131193e-02 -1.16876796e-01
+  -4.99763675e-02  9.25852135e-02 -7.18042115e-03  2.81296641e-01
+   3.02876025e-01  3.22909057e-01  1.41545877e-01  1.29504740e-01
+   5.14926724e-02  3.46879549e-02  3.90420854e-02  1.79429859e-01
+   1.14646055e-01  9.69258696e-02  6.13500774e-02  1.59740344e-01
+   1.03339665e-01  4.56896536e-02  1.50359377e-01  6.10661916e-02
+   1.62179902e-01  1.16912320e-01  1.21229380e-01  3.39410454e-02
+   1.27826035e-01  1.14865623e-01  1.41941920e-01 -3.67077291e-02
+   8.17971751e-02  1.50048211e-01  5.66956326e-02  1.59306735e-01
+   2.32396409e-01  2.45639145e-01  1.67993933e-01 -1.88249379e-01
+   2.86686897e-01  7.50302672e-02  8.29574466e-02 -2.12627419e-05
+   8.94906372e-03  2.49223481e-03  1.30620390e-01 -2.12627419e-05
+   1.51041716e-01 -2.12627419e-05  3.69497165e-02  1.89923886e-02
+  -9.68784653e-03  1.89899504e-01  4.05862592e-02  8.41266289e-02]]
+start testing...
+Processed 10000 rows
+Processed 20000 rows
+Processed 30000 rows
+Processed 40000 rows
+Processed 50000 rows
+Processed 60000 rows
+Processed 70000 rows
+Processed 80000 rows
+Processed 90000 rows
+Processed 100000 rows
+Processed 110000 rows
+Processed 120000 rows
+Processed 130000 rows
+0 0.9978753541076487 1409 1412
+1 0.9779299847792998 2570 2628
+10 0.9928057553956835 138 139
+11 0.997076878105817 3411 3421
+12 1.0 13 13
+13 0.9857142857142858 138 140
+14 0.9411764705882353 16 17
+15 0.987012987012987 1216 1232
+16 1.0 309 309
+17 0.995 398 400
+18 0.9803921568627451 100 102
+19 0.9888579387186629 355 359
+2 0.9867947178871549 822 833
+20 0.8442930153321976 2478 2935
+21 0.9718004338394793 448 461
+22 0.26666666666666666 8 30
+23 0.965349754976365 22260 23059
+24 0.9306634787806336 10899 11711
+25 0.6080691642651297 211 347
+26 0.5 2 4
+27 0.68 34 50
+28 0.9948239148239149 60734 61050
+3 0.9939903846153846 827 832
+4 0.9948105864037364 1917 1927
+5 0.9910342619276337 12380 12492
+6 0.9949937421777222 795 799
+7 0.9994117647058823 1699 1700
+8 0.9951651893634166 2470 2482
+9 0.9574468085106383 90 94
+Top-1 accuracy: 0.978385683091817
+Top-3 accuracy: 0.9981218219853716
+Top-5 accuracy: 0.9996564308509827
+the accuracy on test data:   97.8386 %
+starting retraining
+K= 18 top_k_indices [25 14 24 56 13 23 53 52 69 31 17 54 15 40 35 51 64 38]
+top_k_weights [64 64 64 16 64 64 64 64 64 64 64 16 64 64 64 64 16 64]
+total_weight 240 total_value 1.550466150045395 selected_items [16, 11, 3, 2, 1, 0]
+Packet Algorithm : selected_features_index [64 54 56 24 14 25] 最终选择特征数量： 6
+init data completed!
+2024-08-27 04:25:40.174611: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1618] Found device 0 with properties: 
+name: NVIDIA GeForce RTX 2080 Ti major: 7 minor: 5 memoryClockRate(GHz): 1.65
+pciBusID: 0000:04:00.0
+2024-08-27 04:25:40.174874: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1618] Found device 1 with properties: 
+name: NVIDIA GeForce RTX 2080 Ti major: 7 minor: 5 memoryClockRate(GHz): 1.65
+pciBusID: 0000:83:00.0
+2024-08-27 04:25:40.174947: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcudart.so.10.0
+2024-08-27 04:25:40.174993: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcublas.so.10.0
+2024-08-27 04:25:40.175020: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcufft.so.10.0
+2024-08-27 04:25:40.175045: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcurand.so.10.0
+2024-08-27 04:25:40.175068: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcusolver.so.10.0
+2024-08-27 04:25:40.175092: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcusparse.so.10.0
+2024-08-27 04:25:40.175118: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcudnn.so.7
+2024-08-27 04:25:40.175908: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1746] Adding visible gpu devices: 0, 1
+2024-08-27 04:25:40.175974: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1159] Device interconnect StreamExecutor with strength 1 edge matrix:
+2024-08-27 04:25:40.175988: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1165]      0 1 
+2024-08-27 04:25:40.175998: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1178] 0:   N N 
+2024-08-27 04:25:40.176007: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1178] 1:   N N 
+2024-08-27 04:25:40.176743: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1304] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 10015 MB memory) -> physical GPU (device: 0, name: NVIDIA GeForce RTX 2080 Ti, pci bus id: 0000:04:00.0, compute capability: 7.5)
+2024-08-27 04:25:40.176973: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1304] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:1 with 10015 MB memory) -> physical GPU (device: 1, name: NVIDIA GeForce RTX 2080 Ti, pci bus id: 0000:83:00.0, compute capability: 7.5)
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/differentPacketSize_pcapResnetPacket_18_256.py:557: The name tf.train.AdamOptimizer is deprecated. Please use tf.compat.v1.train.AdamOptimizer instead.
+
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/differentPacketSize_pcapResnetPacket_18_256.py:557: The name tf.train.AdamOptimizer is deprecated. Please use tf.compat.v1.train.AdamOptimizer instead.
+
+start retraining...
+Epoch 1 completed, average loss: 2.5590724269561287, duration: 465.08 seconds
+Epoch 2 completed, average loss: 1.346227272817397, duration: 459.99 seconds
+Epoch 3 completed, average loss: 1.012153536154719, duration: 459.94 seconds
+Epoch 4 completed, average loss: 0.8708890219588347, duration: 459.97 seconds
+Epoch 5 completed, average loss: 0.7877874118499596, duration: 460.19 seconds
+Epoch 6 completed, average loss: 0.7361359136027692, duration: 460.27 seconds
+Epoch 7 completed, average loss: 0.6897930381011007, duration: 460.35 seconds
+Epoch 8 completed, average loss: 0.6474125776973236, duration: 460.29 seconds
+Epoch 9 completed, average loss: 0.6474132132469883, duration: 460.63 seconds
+Epoch 10 completed, average loss: 0.6111498478016693, duration: 460.73 seconds
+Epoch 11 completed, average loss: 0.5896322517816363, duration: 460.55 seconds
+count >= 5: 连续10个epoch满足条件 变化不大
+start testing...
+Processed 10000 rows
+Processed 20000 rows
+Processed 30000 rows
+Processed 40000 rows
+Processed 50000 rows
+Processed 60000 rows
+Processed 70000 rows
+Processed 80000 rows
+Processed 90000 rows
+Processed 100000 rows
+Processed 110000 rows
+Processed 120000 rows
+Processed 130000 rows
+0 0.9943342776203966 1404 1412
+1 0.8706240487062404 2288 2628
+10 1.0 139 139
+11 0.971645717626425 3324 3421
+12 0.9230769230769231 12 13
+13 0.9785714285714285 137 140
+14 1.0 17 17
+15 0.9448051948051948 1164 1232
+16 0.9935275080906149 307 309
+17 0.9975 399 400
+18 0.8333333333333334 85 102
+19 0.6685236768802229 240 359
+2 0.9375750300120048 781 833
+20 0.6160136286201022 1808 2935
+21 0.9088937093275488 419 461
+22 0.1 3 30
+23 0.9073680558567154 20923 23059
+24 0.8015540944411237 9387 11711
+25 0.38904899135446686 135 347
+26 0.5 2 4
+27 0.42 21 50
+28 0.9413595413595414 57470 61050
+3 0.9735576923076923 810 832
+4 0.939802802283342 1811 1927
+5 0.9994396413704771 12485 12492
+6 0.9799749687108886 783 799
+7 0.9494117647058824 1614 1700
+8 0.9790491539081386 2430 2482
+9 0.925531914893617 87 94
+Top-1 accuracy: 0.9198873093191223
+Top-3 accuracy: 0.9198873093191223
+Top-5 accuracy: 0.9198873093191223
+the accuracy on test data2: 91.9887 %

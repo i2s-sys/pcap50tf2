@@ -1,0 +1,336 @@
+2024-11-23 22:47:56.719545: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.11.0
+当前脚本的文件名是: pcapTrainResPacket_ES2_24.py
+2024-11-23 22:47:59.027544: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX512F
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2024-11-23 22:47:59.036979: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2024-11-23 22:47:59.039636: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcuda.so.1
+2024-11-23 22:47:59.052119: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:b1:00.0 name: NVIDIA GeForce RTX 3090 computeCapability: 8.6
+coreClock: 1.74GHz coreCount: 82 deviceMemorySize: 23.69GiB deviceMemoryBandwidth: 871.81GiB/s
+2024-11-23 22:47:59.052161: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.11.0
+2024-11-23 22:47:59.055868: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.11
+2024-11-23 22:47:59.055963: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.11
+2024-11-23 22:47:59.057435: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2024-11-23 22:47:59.057784: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2024-11-23 22:47:59.060941: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2024-11-23 22:47:59.061708: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.11
+2024-11-23 22:47:59.061899: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.8
+2024-11-23 22:47:59.062288: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0
+2024-11-23 22:47:59.062321: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.11.0
+2024-11-23 22:47:59.668269: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1261] Device interconnect StreamExecutor with strength 1 edge matrix:
+2024-11-23 22:47:59.668330: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1267]      0 
+2024-11-23 22:47:59.668340: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 0:   N 
+2024-11-23 22:47:59.669067: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 20725 MB memory) -> physical GPU (device: 0, name: NVIDIA GeForce RTX 3090, pci bus id: 0000:b1:00.0, compute capability: 8.6)
+BETA = 0.9999, GAMMA = 1
+init data completed!
+2024-11-23 22:48:08.421146: I tensorflow/compiler/jit/xla_cpu_device.cc:41] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2024-11-23 22:48:08.421622: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:b1:00.0 name: NVIDIA GeForce RTX 3090 computeCapability: 8.6
+coreClock: 1.74GHz coreCount: 82 deviceMemorySize: 23.69GiB deviceMemoryBandwidth: 871.81GiB/s
+2024-11-23 22:48:08.421660: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.11.0
+2024-11-23 22:48:08.421733: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.11
+2024-11-23 22:48:08.421749: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.11
+2024-11-23 22:48:08.421763: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2024-11-23 22:48:08.421789: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2024-11-23 22:48:08.421802: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2024-11-23 22:48:08.421816: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.11
+2024-11-23 22:48:08.421829: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.8
+2024-11-23 22:48:08.422148: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0
+2024-11-23 22:48:09.404080: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2024-11-23 22:48:09.404529: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:b1:00.0 name: NVIDIA GeForce RTX 3090 computeCapability: 8.6
+coreClock: 1.74GHz coreCount: 82 deviceMemorySize: 23.69GiB deviceMemoryBandwidth: 871.81GiB/s
+2024-11-23 22:48:09.404564: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.11.0
+2024-11-23 22:48:09.404599: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.11
+2024-11-23 22:48:09.404613: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.11
+2024-11-23 22:48:09.404626: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2024-11-23 22:48:09.404640: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2024-11-23 22:48:09.404653: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2024-11-23 22:48:09.404667: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.11
+2024-11-23 22:48:09.404680: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.8
+2024-11-23 22:48:09.404980: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0
+2024-11-23 22:48:09.405012: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1261] Device interconnect StreamExecutor with strength 1 edge matrix:
+2024-11-23 22:48:09.405021: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1267]      0 
+2024-11-23 22:48:09.405029: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 0:   N 
+2024-11-23 22:48:09.405352: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 20725 MB memory) -> physical GPU (device: 0, name: NVIDIA GeForce RTX 3090, pci bus id: 0000:b1:00.0, compute capability: 8.6)
+2024-11-23 22:48:11.279491: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:196] None of the MLIR optimization passes are enabled (registered 0 passes)
+2024-11-23 22:48:11.438356: I tensorflow/core/platform/profile_utils/cpu_utils.cc:112] CPU Frequency: 2100000000 Hz
+2024-11-23 22:48:14.508423: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.11
+2024-11-23 22:48:15.240280: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.11
+2024-11-23 22:48:15.267363: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.8
+2024-11-23 22:48:17.541459: W tensorflow/stream_executor/gpu/asm_compiler.cc:63] Running ptxas --version returned 256
+2024-11-23 22:48:17.703180: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] Internal: ptxas exited with non-zero error code 256, output: 
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+2024-11-23 22:48:55.956490: I tensorflow/stream_executor/cuda/cuda_blas.cc:1838] TensorFloat-32 will be used for the matrix multiplication. This will only be logged once.
+Epoch 1 completed, average loss: 12.708713334023468, duration: 190.64 seconds
+Macro-F1: 0.7368692416510467
+Micro-F1: 0.7397090134847408
+Epoch 2 completed, average loss: 4.859914583615898, duration: 85.58 seconds
+Macro-F1: 0.7603058516848828
+Micro-F1: 0.7619322214336409
+Epoch 2, Intersection size: 24
+Epoch 3 completed, average loss: 3.3163613737144364, duration: 83.24 seconds
+Macro-F1: 0.7871818282988983
+Micro-F1: 0.7874378992193045
+Epoch 3, Intersection size: 22
+Epoch 4 completed, average loss: 2.66464474307358, duration: 86.73 seconds
+Macro-F1: 0.7592910287833843
+Micro-F1: 0.7609119943222143
+Epoch 4, Intersection size: 23
+Epoch 5 completed, average loss: 2.1179375640964664, duration: 89.07 seconds
+Macro-F1: 0.7601318038961088
+Micro-F1: 0.76166607523066
+Epoch 5, Intersection size: 23
+Epoch 6 completed, average loss: 1.8985025188014881, duration: 86.90 seconds
+Macro-F1: 0.7639975153665426
+Micro-F1: 0.7653921220723917
+Epoch 6, Intersection size: 24
+Epoch 7 completed, average loss: 1.8095671711565275, duration: 86.94 seconds
+Macro-F1: 0.7802148527656247
+Micro-F1: 0.7810503903477644
+Epoch 7, Intersection size: 24
+Epoch 8 completed, average loss: 1.6191184314770428, duration: 86.78 seconds
+Macro-F1: 0.7774886255871925
+Micro-F1: 0.778388928317956
+Epoch 8, Intersection size: 24
+Epoch 9 completed, average loss: 1.5296998531065458, duration: 90.50 seconds
+Macro-F1: 0.7673992945271353
+Micro-F1: 0.7686302342086587
+Epoch 9, Intersection size: 24
+Epoch 10 completed, average loss: 1.7399966865550818, duration: 90.19 seconds
+Macro-F1: 0.7699065605889995
+Micro-F1: 0.7710699077359828
+Epoch 10, Intersection size: 23
+Epoch 11 completed, average loss: 1.3361983224295262, duration: 89.48 seconds
+Macro-F1: 0.7703461486439664
+Micro-F1: 0.7714247693399574
+Epoch 11, Intersection size: 24
+Epoch 12 completed, average loss: 1.2513310197566643, duration: 88.01 seconds
+Macro-F1: 0.780968246420401
+Micro-F1: 0.7817157558552165
+Epoch 12, Intersection size: 24
+Epoch 13 completed, average loss: 1.2565954841362934, duration: 90.77 seconds
+Macro-F1: 0.7837567608873885
+Micro-F1: 0.7844215755855216
+Epoch 13, Intersection size: 24
+Epoch 14 completed, average loss: 1.1478901568504913, duration: 92.21 seconds
+Macro-F1: 0.7881362554348275
+Micro-F1: 0.7886799148332151
+Epoch 14, Intersection size: 23
+Epoch 15 completed, average loss: 1.112848745344767, duration: 91.43 seconds
+Macro-F1: 0.7772464646385632
+Micro-F1: 0.7781227821149752
+Epoch 15, Intersection size: 24
+Epoch 16 completed, average loss: 1.012981290520146, duration: 89.85 seconds
+Macro-F1: 0.7818470505262309
+Micro-F1: 0.7826029098651527
+Epoch 16, Intersection size: 23
+Epoch 17 completed, average loss: 0.9749829239189262, duration: 91.33 seconds
+Macro-F1: 0.7870533142566469
+Micro-F1: 0.7876596877217884
+Epoch 17, Intersection size: 24
+Epoch 18 completed, average loss: 0.9021988280715678, duration: 94.42 seconds
+Macro-F1: 0.7957912624628654
+Micro-F1: 0.7961763662171752
+Epoch 18, Intersection size: 24
+Epoch 19 completed, average loss: 0.890095913218622, duration: 93.12 seconds
+Macro-F1: 0.7816272795274275
+Micro-F1: 0.7823367636621716
+Epoch 19, Intersection size: 24
+Epoch 20 completed, average loss: 0.8898721538991402, duration: 91.94 seconds
+Macro-F1: 0.780084350560956
+Micro-F1: 0.7808729595457772
+Epoch 20, Intersection size: 24
+Epoch 21 completed, average loss: 0.8081863354096507, duration: 91.90 seconds
+Macro-F1: 0.7793821126187996
+Micro-F1: 0.7802075940383251
+Epoch 21, Intersection size: 24
+Epoch 22 completed, average loss: 0.850008374273141, duration: 95.07 seconds
+Macro-F1: 0.8037299345897038
+Micro-F1: 0.8038946061036196
+Epoch 22, Intersection size: 24
+Epoch 23 completed, average loss: 0.7434371257753574, duration: 95.36 seconds
+Macro-F1: 0.7950397022760026
+Micro-F1: 0.7954222853087295
+Epoch 23, Intersection size: 24
+Epoch 24 completed, average loss: 0.8238271146755272, duration: 94.84 seconds
+Macro-F1: 0.790528643438996
+Micro-F1: 0.790986515259049
+Epoch 24, Intersection size: 24
+Epoch 25 completed, average loss: 0.7761604517652858, duration: 93.36 seconds
+Macro-F1: 0.7885469312205657
+Micro-F1: 0.7890791341376863
+Epoch 25, Intersection size: 23
+Epoch 26 completed, average loss: 0.7372537840922492, duration: 90.51 seconds
+Macro-F1: 0.8031553489299216
+Micro-F1: 0.8033623136976579
+Epoch 26, Intersection size: 24
+Epoch 27 completed, average loss: 0.7092282934439921, duration: 91.36 seconds
+Macro-F1: 0.779493685027743
+Micro-F1: 0.7802519517388219
+Epoch 27, Intersection size: 24
+Epoch 28 completed, average loss: 0.7351751900391608, duration: 90.30 seconds
+Macro-F1: 0.7868794172689402
+Micro-F1: 0.7874822569198012
+Epoch 28, Intersection size: 24
+Epoch 29 completed, average loss: 0.6380073085381854, duration: 90.16 seconds
+Macro-F1: 0.7981282114463661
+Micro-F1: 0.7984386089425124
+Epoch 29, Intersection size: 24
+Epoch 30 completed, average loss: 0.7360257613283347, duration: 89.90 seconds
+Macro-F1: 0.7846572336660184
+Micro-F1: 0.7853087295954577
+Epoch 30, Intersection size: 24
+TSMRecord—100 [24, 22, 23, 23, 24, 24, 24, 24, 23, 24, 24, 24, 23, 24, 23, 24, 24, 24, 24, 24, 24, 24, 24, 23, 24, 24, 24, 24, 24]
+loss_history—100 [12.708713334023468, 4.859914583615898, 3.3163613737144364, 2.66464474307358, 2.1179375640964664, 1.8985025188014881, 1.8095671711565275, 1.6191184314770428, 1.5296998531065458, 1.7399966865550818, 1.3361983224295262, 1.2513310197566643, 1.2565954841362934, 1.1478901568504913, 1.112848745344767, 1.012981290520146, 0.9749829239189262, 0.9021988280715678, 0.890095913218622, 0.8898721538991402, 0.8081863354096507, 0.850008374273141, 0.7434371257753574, 0.8238271146755272, 0.7761604517652858, 0.7372537840922492, 0.7092282934439921, 0.7351751900391608, 0.6380073085381854, 0.7360257613283347]
+Total training time: 9232.17 seconds
+scaling_factor_value： [[1.0966233e+00 1.0243171e+00 1.0214381e+00 9.7528386e-01 7.7625871e-01
+  8.2317973e-05 8.7950295e-01 8.0032700e-01 6.5793335e-01 1.1846721e+00
+  1.0122111e+00 9.3181449e-01 2.8304656e-03 9.5096999e-01 9.8471367e-01
+  4.7448489e-01 1.0139586e+00 9.5040911e-01 1.0334536e+00 1.6448414e-05
+  2.3680386e-06 9.7268504e-01 1.0560690e+00 1.0774244e+00 9.6138328e-01
+  9.5744807e-01 9.7998840e-01 1.0016979e+00 9.8707789e-01 9.0295303e-01
+  1.0265977e+00 1.0381866e+00 1.0027593e+00 1.0059960e+00 1.0035548e+00
+  1.0075116e+00 1.1051412e+00 1.0412430e+00 9.5460176e-01 1.1510035e+00
+  1.1043843e+00]]
+start testing...
+sorted_indices： [ 9 39 36 40  0 23 22 37 31 18 30  1  2 16 10 35 33 34 32 27 28 14 26  3
+ 21 24 25 38 13 17 11 29  6  7  4  8 15 12  5 19 20]
+Processed 10000 rows
+Processed 20000 rows
+0 0.9753887344248791 9472 9711
+1 0.6414712070443388 8232 12833
+Top-1 accuracy: 0.7853087295954577
+Top-3 accuracy: 1.0
+Top-5 accuracy: 1.0
+Macro-F1: 0.7846572336660184
+Micro-F1: 0.7853087295954577
+loss_history [12.708713334023468, 4.859914583615898, 3.3163613737144364, 2.66464474307358, 2.1179375640964664, 1.8985025188014881, 1.8095671711565275, 1.6191184314770428, 1.5296998531065458, 1.7399966865550818, 1.3361983224295262, 1.2513310197566643, 1.2565954841362934, 1.1478901568504913, 1.112848745344767, 1.012981290520146, 0.9749829239189262, 0.9021988280715678, 0.890095913218622, 0.8898721538991402, 0.8081863354096507, 0.850008374273141, 0.7434371257753574, 0.8238271146755272, 0.7761604517652858, 0.7372537840922492, 0.7092282934439921, 0.7351751900391608, 0.6380073085381854, 0.7360257613283347]
+macro_F1List [0.7368692416510467, 0.7603058516848828, 0.7871818282988983, 0.7592910287833843, 0.7601318038961088, 0.7639975153665426, 0.7802148527656247, 0.7774886255871925, 0.7673992945271353, 0.7699065605889995, 0.7703461486439664, 0.780968246420401, 0.7837567608873885, 0.7881362554348275, 0.7772464646385632, 0.7818470505262309, 0.7870533142566469, 0.7957912624628654, 0.7816272795274275, 0.780084350560956, 0.7793821126187996, 0.8037299345897038, 0.7950397022760026, 0.790528643438996, 0.7885469312205657, 0.8031553489299216, 0.779493685027743, 0.7868794172689402, 0.7981282114463661, 0.7846572336660184]
+micro_F1List [0.7397090134847408, 0.7619322214336409, 0.7874378992193045, 0.7609119943222143, 0.76166607523066, 0.7653921220723917, 0.7810503903477644, 0.778388928317956, 0.7686302342086587, 0.7710699077359828, 0.7714247693399574, 0.7817157558552165, 0.7844215755855216, 0.7886799148332151, 0.7781227821149752, 0.7826029098651527, 0.7876596877217884, 0.7961763662171752, 0.7823367636621716, 0.7808729595457772, 0.7802075940383251, 0.8038946061036196, 0.7954222853087295, 0.790986515259049, 0.7890791341376863, 0.8033623136976579, 0.7802519517388219, 0.7874822569198012, 0.7984386089425124, 0.7853087295954577]
+starting retraining
+K= 24 top_k_indices [ 9 39 36 40  0 23 22 37 31 18 30  1  2 16 10 35 33 34 32 27 28 14 26  3]
+init data completed!
+2024-11-24 01:26:07.605741: I tensorflow/compiler/jit/xla_gpu_device.cc:99] Not creating XLA devices, tf_xla_enable_xla_devices not set
+2024-11-24 01:26:07.606312: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1720] Found device 0 with properties: 
+pciBusID: 0000:b1:00.0 name: NVIDIA GeForce RTX 3090 computeCapability: 8.6
+coreClock: 1.74GHz coreCount: 82 deviceMemorySize: 23.69GiB deviceMemoryBandwidth: 871.81GiB/s
+2024-11-24 01:26:07.606351: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudart.so.11.0
+2024-11-24 01:26:07.606419: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublas.so.11
+2024-11-24 01:26:07.606436: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcublasLt.so.11
+2024-11-24 01:26:07.606460: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcufft.so.10
+2024-11-24 01:26:07.606479: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcurand.so.10
+2024-11-24 01:26:07.606497: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusolver.so.10
+2024-11-24 01:26:07.606515: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcusparse.so.11
+2024-11-24 01:26:07.606531: I tensorflow/stream_executor/platform/default/dso_loader.cc:49] Successfully opened dynamic library libcudnn.so.8
+2024-11-24 01:26:07.606859: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1862] Adding visible gpu devices: 0
+2024-11-24 01:26:07.606942: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1261] Device interconnect StreamExecutor with strength 1 edge matrix:
+2024-11-24 01:26:07.606952: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1267]      0 
+2024-11-24 01:26:07.606959: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1280] 0:   N 
+2024-11-24 01:26:07.607337: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1406] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 20725 MB memory) -> physical GPU (device: 0, name: NVIDIA GeForce RTX 3090, pci bus id: 0000:b1:00.0, compute capability: 8.6)
+start retraining...
+Macro-F1: 0.7900525556809888
+Micro-F1: 0.7906316536550744
+Epoch 1 completed, average loss: 4.240594326143045, duration: 831.59 seconds
+Macro-F1: 0.7820978874242825
+Micro-F1: 0.7828246983676367
+Epoch 2 completed, average loss: 1.50569344578333, duration: 673.07 seconds
+Macro-F1: 0.786058298736364
+Micro-F1: 0.7866838183108588
+Epoch 3 completed, average loss: 1.1009788347457983, duration: 671.69 seconds
+Macro-F1: 0.7908744985802328
+Micro-F1: 0.7914300922640172
+Epoch 4 completed, average loss: 0.9291415776730326, duration: 672.47 seconds
+Macro-F1: 0.7939610405040569
+Micro-F1: 0.794402058197303
+Epoch 5 completed, average loss: 0.787850080387689, duration: 677.36 seconds
+Macro-F1: 0.8055891065200675
+Micro-F1: 0.8058019872249823
+Epoch 6 completed, average loss: 0.715137357002171, duration: 676.18 seconds
+Macro-F1: 0.7944814506677377
+Micro-F1: 0.7948456352022711
+Epoch 7 completed, average loss: 0.6456146510507846, duration: 676.30 seconds
+Macro-F1: 0.7678290925119614
+Micro-F1: 0.7690294535131299
+Epoch 8 completed, average loss: 0.6223472192595644, duration: 672.51 seconds
+Macro-F1: 0.785609288424105
+Micro-F1: 0.7862402413058907
+Epoch 9 completed, average loss: 0.5715028457913697, duration: 674.91 seconds
+Macro-F1: 0.8063078708114835
+Micro-F1: 0.806556068133428
+Epoch 10 completed, average loss: 0.5378225392311486, duration: 675.21 seconds
+Macro-F1: 0.7924148348742508
+Micro-F1: 0.7928938963804116
+Epoch 11 completed, average loss: 0.49120010498720273, duration: 674.08 seconds
+Macro-F1: 0.8209065572481851
+Micro-F1: 0.82097232079489
+Epoch 12 completed, average loss: 0.4679748724894263, duration: 678.26 seconds
+Macro-F1: 0.8065485824966223
+Micro-F1: 0.8067334989354152
+Epoch 13 completed, average loss: 0.45105370273006873, duration: 683.70 seconds
+Macro-F1: 0.7728139663516493
+Micro-F1: 0.7739088005677786
+Epoch 14 completed, average loss: 0.4342676498514992, duration: 691.64 seconds
+Macro-F1: 0.7979501564515844
+Micro-F1: 0.7982168204400284
+Epoch 15 completed, average loss: 0.4081832254563945, duration: 691.71 seconds
+Macro-F1: 0.8018020825469261
+Micro-F1: 0.8020759403832506
+Epoch 16 completed, average loss: 0.3857089503924198, duration: 696.00 seconds
+Macro-F1: 0.7908367154426881
+Micro-F1: 0.7913857345635202
+Epoch 17 completed, average loss: 0.39786343911786404, duration: 692.92 seconds
+Macro-F1: 0.8128313799448842
+Micro-F1: 0.8129879347054648
+Epoch 18 completed, average loss: 0.361999745063542, duration: 693.35 seconds
+Macro-F1: 0.8060320281484183
+Micro-F1: 0.8062455642299502
+Epoch 19 completed, average loss: 0.3546867631106046, duration: 694.03 seconds
+Macro-F1: 0.8122831483815287
+Micro-F1: 0.8124112845990064
+Epoch 20 completed, average loss: 0.3434190374728149, duration: 691.01 seconds
+Macro-F1: 0.7891844158380059
+Micro-F1: 0.7897444996451383
+Epoch 21 completed, average loss: 0.3258890729450373, duration: 690.82 seconds
+Macro-F1: 0.8180089559064938
+Micro-F1: 0.8180890702625976
+Epoch 22 completed, average loss: 0.3305089239046556, duration: 692.45 seconds
+Macro-F1: 0.8160486461825391
+Micro-F1: 0.8161373314407381
+Epoch 23 completed, average loss: 0.32424893352314615, duration: 694.14 seconds
+Macro-F1: 0.8005751062260078
+Micro-F1: 0.8008782824698367
+Epoch 24 completed, average loss: 0.3081075735389038, duration: 694.48 seconds
+Macro-F1: 0.8061589184271301
+Micro-F1: 0.8063786373314407
+Epoch 25 completed, average loss: 0.32056489626496365, duration: 701.25 seconds
+Macro-F1: 0.8069132773052883
+Micro-F1: 0.8071327182398864
+Epoch 26 completed, average loss: 0.2840885511253844, duration: 697.99 seconds
+Macro-F1: 0.8107156002820499
+Micro-F1: 0.8108587650816181
+Epoch 27 completed, average loss: 0.30444262065759203, duration: 683.95 seconds
+Macro-F1: 0.791046512434102
+Micro-F1: 0.7915631653655074
+Epoch 28 completed, average loss: 0.2984914296450936, duration: 685.07 seconds
+Macro-F1: 0.8010807668342679
+Micro-F1: 0.8013662171753017
+Epoch 29 completed, average loss: 0.30041473642103717, duration: 686.11 seconds
+Macro-F1: 0.7890218828418653
+Micro-F1: 0.7895670688431512
+Epoch 30 completed, average loss: 0.2880022863802395, duration: 685.57 seconds
+dnn2_loss_history [4.240594326143045, 1.50569344578333, 1.1009788347457983, 0.9291415776730326, 0.787850080387689, 0.715137357002171, 0.6456146510507846, 0.6223472192595644, 0.5715028457913697, 0.5378225392311486, 0.49120010498720273, 0.4679748724894263, 0.45105370273006873, 0.4342676498514992, 0.4081832254563945, 0.3857089503924198, 0.39786343911786404, 0.361999745063542, 0.3546867631106046, 0.3434190374728149, 0.3258890729450373, 0.3305089239046556, 0.32424893352314615, 0.3081075735389038, 0.32056489626496365, 0.2840885511253844, 0.30444262065759203, 0.2984914296450936, 0.30041473642103717, 0.2880022863802395]
+dnn2_macro_F1List [0.7906316536550744, 0.7828246983676367, 0.7866838183108588, 0.7914300922640172, 0.794402058197303, 0.8058019872249823, 0.7948456352022711, 0.7690294535131299, 0.7862402413058907, 0.806556068133428, 0.7928938963804116, 0.82097232079489, 0.8067334989354152, 0.7739088005677786, 0.7982168204400284, 0.8020759403832506, 0.7913857345635202, 0.8129879347054648, 0.8062455642299502, 0.8124112845990064, 0.7897444996451383, 0.8180890702625976, 0.8161373314407381, 0.8008782824698367, 0.8063786373314407, 0.8071327182398864, 0.8108587650816181, 0.7915631653655074, 0.8013662171753017, 0.7895670688431512]
+dnn2_micro_F1List [0.7900525556809888, 0.7820978874242825, 0.786058298736364, 0.7908744985802328, 0.7939610405040569, 0.8055891065200675, 0.7944814506677377, 0.7678290925119614, 0.785609288424105, 0.8063078708114835, 0.7924148348742508, 0.8209065572481851, 0.8065485824966223, 0.7728139663516493, 0.7979501564515844, 0.8018020825469261, 0.7908367154426881, 0.8128313799448842, 0.8060320281484183, 0.8122831483815287, 0.7891844158380059, 0.8180089559064938, 0.8160486461825391, 0.8005751062260078, 0.8061589184271301, 0.8069132773052883, 0.8107156002820499, 0.791046512434102, 0.8010807668342679, 0.7890218828418653]
+start testing...
+Processed 10000 rows
+Processed 20000 rows
+0 0.9754917104314694 9473 9711
+1 0.6488739967271877 8327 12833
+Top-1 accuracy: 0.7895670688431512
+Top-3 accuracy: 1.0
+Top-5 accuracy: 1.0
+Macro-F1: 0.7890218828418653
+Micro-F1: 0.7895670688431512

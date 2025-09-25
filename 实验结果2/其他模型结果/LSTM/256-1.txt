@@ -1,0 +1,347 @@
+当前脚本的文件名是: pcapTrainLSTMPacket_256.py
+2024-08-31 00:47:33.143984: I tensorflow/core/platform/cpu_feature_guard.cc:142] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
+2024-08-31 00:47:33.176121: I tensorflow/core/platform/profile_utils/cpu_utils.cc:94] CPU Frequency: 2197640000 Hz
+2024-08-31 00:47:33.178818: I tensorflow/compiler/xla/service/service.cc:168] XLA service 0x60abf80 initialized for platform Host (this does not guarantee that XLA will be used). Devices:
+2024-08-31 00:47:33.178843: I tensorflow/compiler/xla/service/service.cc:176]   StreamExecutor device (0): Host, Default Version
+2024-08-31 00:47:33.181823: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcuda.so.1
+2024-08-31 00:47:33.323629: I tensorflow/compiler/xla/service/service.cc:168] XLA service 0x3f1a210 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+2024-08-31 00:47:33.323670: I tensorflow/compiler/xla/service/service.cc:176]   StreamExecutor device (0): NVIDIA GeForce RTX 2080 Ti, Compute Capability 7.5
+2024-08-31 00:47:33.323694: I tensorflow/compiler/xla/service/service.cc:176]   StreamExecutor device (1): NVIDIA GeForce RTX 2080 Ti, Compute Capability 7.5
+2024-08-31 00:47:33.324309: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1618] Found device 0 with properties: 
+name: NVIDIA GeForce RTX 2080 Ti major: 7 minor: 5 memoryClockRate(GHz): 1.65
+pciBusID: 0000:04:00.0
+2024-08-31 00:47:33.324539: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1618] Found device 1 with properties: 
+name: NVIDIA GeForce RTX 2080 Ti major: 7 minor: 5 memoryClockRate(GHz): 1.65
+pciBusID: 0000:83:00.0
+2024-08-31 00:47:33.324830: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcudart.so.10.0
+2024-08-31 00:47:33.326347: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcublas.so.10.0
+2024-08-31 00:47:33.327657: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcufft.so.10.0
+2024-08-31 00:47:33.328006: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcurand.so.10.0
+2024-08-31 00:47:33.329774: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcusolver.so.10.0
+2024-08-31 00:47:33.331048: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcusparse.so.10.0
+2024-08-31 00:47:33.335231: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcudnn.so.7
+2024-08-31 00:47:33.336116: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1746] Adding visible gpu devices: 0, 1
+2024-08-31 00:47:33.336168: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcudart.so.10.0
+2024-08-31 00:47:33.337363: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1159] Device interconnect StreamExecutor with strength 1 edge matrix:
+2024-08-31 00:47:33.337382: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1165]      0 1 
+2024-08-31 00:47:33.337390: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1178] 0:   N N 
+2024-08-31 00:47:33.337395: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1178] 1:   N N 
+2024-08-31 00:47:33.338103: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1304] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 9867 MB memory) -> physical GPU (device: 0, name: NVIDIA GeForce RTX 2080 Ti, pci bus id: 0000:04:00.0, compute capability: 7.5)
+2024-08-31 00:47:33.339045: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1304] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:1 with 9867 MB memory) -> physical GPU (device: 1, name: NVIDIA GeForce RTX 2080 Ti, pci bus id: 0000:83:00.0, compute capability: 7.5)
+init data completed!
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/pcapLSTMPacket.py:139: The name tf.random_normal is deprecated. Please use tf.random.normal instead.
+
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/pcapLSTMPacket.py:139: The name tf.random_normal is deprecated. Please use tf.random.normal instead.
+
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/pcapLSTMPacket.py:142: BasicLSTMCell.__init__ (from tensorflow.python.ops.rnn_cell_impl) is deprecated and will be removed in a future version.
+Instructions for updating:
+This class is equivalent as tf.keras.layers.LSTMCell, and will be replaced by that in Tensorflow 2.0.
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/pcapLSTMPacket.py:142: BasicLSTMCell.__init__ (from tensorflow.python.ops.rnn_cell_impl) is deprecated and will be removed in a future version.
+Instructions for updating:
+This class is equivalent as tf.keras.layers.LSTMCell, and will be replaced by that in Tensorflow 2.0.
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/pcapLSTMPacket.py:143: static_rnn (from tensorflow.python.ops.rnn) is deprecated and will be removed in a future version.
+Instructions for updating:
+Please use `keras.layers.RNN(cell, unroll=True)`, which is equivalent to this API
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/pcapLSTMPacket.py:143: static_rnn (from tensorflow.python.ops.rnn) is deprecated and will be removed in a future version.
+Instructions for updating:
+Please use `keras.layers.RNN(cell, unroll=True)`, which is equivalent to this API
+WARNING:tensorflow:From /home/xuke/lib/python3.7/site-packages/tensorflow_core/python/ops/rnn_cell_impl.py:735: Layer.add_variable (from tensorflow.python.keras.engine.base_layer) is deprecated and will be removed in a future version.
+Instructions for updating:
+Please use `layer.add_weight` method instead.
+WARNING:tensorflow:From /home/xuke/lib/python3.7/site-packages/tensorflow_core/python/ops/rnn_cell_impl.py:735: Layer.add_variable (from tensorflow.python.keras.engine.base_layer) is deprecated and will be removed in a future version.
+Instructions for updating:
+Please use `layer.add_weight` method instead.
+WARNING:tensorflow:From /home/xuke/lib/python3.7/site-packages/tensorflow_core/python/ops/rnn_cell_impl.py:739: calling Zeros.__init__ (from tensorflow.python.ops.init_ops) with dtype is deprecated and will be removed in a future version.
+Instructions for updating:
+Call initializer instance with the dtype argument instead of passing it to the constructor
+WARNING:tensorflow:From /home/xuke/lib/python3.7/site-packages/tensorflow_core/python/ops/rnn_cell_impl.py:739: calling Zeros.__init__ (from tensorflow.python.ops.init_ops) with dtype is deprecated and will be removed in a future version.
+Instructions for updating:
+Call initializer instance with the dtype argument instead of passing it to the constructor
+2024-08-31 00:50:23.371696: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1618] Found device 0 with properties: 
+name: NVIDIA GeForce RTX 2080 Ti major: 7 minor: 5 memoryClockRate(GHz): 1.65
+pciBusID: 0000:04:00.0
+2024-08-31 00:50:23.372010: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1618] Found device 1 with properties: 
+name: NVIDIA GeForce RTX 2080 Ti major: 7 minor: 5 memoryClockRate(GHz): 1.65
+pciBusID: 0000:83:00.0
+2024-08-31 00:50:23.372119: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcudart.so.10.0
+2024-08-31 00:50:23.372150: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcublas.so.10.0
+2024-08-31 00:50:23.372177: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcufft.so.10.0
+2024-08-31 00:50:23.372203: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcurand.so.10.0
+2024-08-31 00:50:23.372228: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcusolver.so.10.0
+2024-08-31 00:50:23.372253: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcusparse.so.10.0
+2024-08-31 00:50:23.372279: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcudnn.so.7
+2024-08-31 00:50:23.373034: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1746] Adding visible gpu devices: 0, 1
+2024-08-31 00:50:23.374750: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1618] Found device 0 with properties: 
+name: NVIDIA GeForce RTX 2080 Ti major: 7 minor: 5 memoryClockRate(GHz): 1.65
+pciBusID: 0000:04:00.0
+2024-08-31 00:50:23.374972: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1618] Found device 1 with properties: 
+name: NVIDIA GeForce RTX 2080 Ti major: 7 minor: 5 memoryClockRate(GHz): 1.65
+pciBusID: 0000:83:00.0
+2024-08-31 00:50:23.375006: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcudart.so.10.0
+2024-08-31 00:50:23.375029: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcublas.so.10.0
+2024-08-31 00:50:23.375050: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcufft.so.10.0
+2024-08-31 00:50:23.375071: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcurand.so.10.0
+2024-08-31 00:50:23.375091: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcusolver.so.10.0
+2024-08-31 00:50:23.375127: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcusparse.so.10.0
+2024-08-31 00:50:23.375147: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcudnn.so.7
+2024-08-31 00:50:23.375975: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1746] Adding visible gpu devices: 0, 1
+2024-08-31 00:50:23.376035: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1159] Device interconnect StreamExecutor with strength 1 edge matrix:
+2024-08-31 00:50:23.376048: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1165]      0 1 
+2024-08-31 00:50:23.376085: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1178] 0:   N N 
+2024-08-31 00:50:23.376093: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1178] 1:   N N 
+2024-08-31 00:50:23.376806: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1304] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 9867 MB memory) -> physical GPU (device: 0, name: NVIDIA GeForce RTX 2080 Ti, pci bus id: 0000:04:00.0, compute capability: 7.5)
+2024-08-31 00:50:23.377077: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1304] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:1 with 9867 MB memory) -> physical GPU (device: 1, name: NVIDIA GeForce RTX 2080 Ti, pci bus id: 0000:83:00.0, compute capability: 7.5)
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:From /home/xuke/lib/python3.7/site-packages/tensorflow_core/python/ops/math_grad.py:1375: where (from tensorflow.python.ops.array_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use tf.where in 2.0, which has the same broadcast rule as np.where
+WARNING:tensorflow:From /home/xuke/lib/python3.7/site-packages/tensorflow_core/python/ops/math_grad.py:1375: where (from tensorflow.python.ops.array_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use tf.where in 2.0, which has the same broadcast rule as np.where
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/pcapLSTMPacket.py:165: The name tf.global_variables_initializer is deprecated. Please use tf.compat.v1.global_variables_initializer instead.
+
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/pcapLSTMPacket.py:165: The name tf.global_variables_initializer is deprecated. Please use tf.compat.v1.global_variables_initializer instead.
+
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/pcapLSTMPacket.py:127: The name tf.train.Saver is deprecated. Please use tf.compat.v1.train.Saver instead.
+
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/pcapLSTMPacket.py:127: The name tf.train.Saver is deprecated. Please use tf.compat.v1.train.Saver instead.
+
+2024-08-31 00:50:28.254768: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcublas.so.10.0
+Epoch 1 completed, average loss: 4.657211198769693, duration: 546.99 seconds
+Epoch 2 completed, average loss: 2.1925782511432845, duration: 694.95 seconds
+Epoch 3 completed, average loss: 1.4981752491803848, duration: 694.97 seconds
+Epoch 4 completed, average loss: 1.1440956202849488, duration: 694.34 seconds
+Epoch 5 completed, average loss: 0.8983855661947574, duration: 694.80 seconds
+Epoch 5, Intersection size: 32
+Epoch 6 completed, average loss: 0.8042921031070552, duration: 694.14 seconds
+Epoch 6, Intersection size: 34
+Epoch 7 completed, average loss: 0.7186594540683388, duration: 694.53 seconds
+Epoch 7, Intersection size: 35
+Epoch 8 completed, average loss: 0.6484999923681235, duration: 693.85 seconds
+Epoch 8, Intersection size: 35
+Epoch 9 completed, average loss: 0.5791804629075227, duration: 693.88 seconds
+Epoch 9, Intersection size: 34
+Epoch 10 completed, average loss: 0.5341831966231031, duration: 694.24 seconds
+Epoch 10, Intersection size: 34
+Epoch 11 completed, average loss: 0.48932343500688114, duration: 694.36 seconds
+Epoch 11, Intersection size: 34
+Epoch 12 completed, average loss: 0.4848289475437905, duration: 694.70 seconds
+Epoch 12, Intersection size: 34
+Epoch 13 completed, average loss: 0.4436982499290455, duration: 688.52 seconds
+Epoch 13, Intersection size: 34
+Epoch 14 completed, average loss: 0.4128303176039839, duration: 682.92 seconds
+Epoch 14, Intersection size: 34
+Epoch 15 completed, average loss: 0.4028430636780075, duration: 683.06 seconds
+Epoch 15, Intersection size: 34
+Epoch 16 completed, average loss: 0.3853622854720535, duration: 677.86 seconds
+Epoch 16, Intersection size: 35
+Epoch 17 completed, average loss: 0.34879419024204467, duration: 550.66 seconds
+Epoch 17, Intersection size: 35
+Epoch 18 completed, average loss: 0.32761363387153725, duration: 588.90 seconds
+Epoch 18, Intersection size: 35
+Epoch 19 completed, average loss: 0.3435603784359395, duration: 589.16 seconds
+Epoch 19, Intersection size: 35
+Epoch 20 completed, average loss: 0.32152727917794444, duration: 565.67 seconds
+Epoch 20, Intersection size: 34
+Epoch 21 completed, average loss: 0.2957901763336921, duration: 456.28 seconds
+Epoch 21, Intersection size: 35
+Epoch 22 completed, average loss: 0.28445289099934223, duration: 494.00 seconds
+Epoch 22, Intersection size: 35
+0.03 差距的 count >=5  模型收敛 但继续查看变化情况
+TSMRecord—100 [32, 34, 35, 35, 34, 34, 34, 34, 34, 34, 34, 35, 35, 35, 35, 34, 35, 35]
+loss_history—100 [4.657211198769693, 2.1925782511432845, 1.4981752491803848, 1.1440956202849488, 0.8983855661947574, 0.8042921031070552, 0.7186594540683388, 0.6484999923681235, 0.5791804629075227, 0.5341831966231031, 0.48932343500688114, 0.4848289475437905, 0.4436982499290455, 0.4128303176039839, 0.4028430636780075, 0.3853622854720535, 0.34879419024204467, 0.32761363387153725, 0.3435603784359395, 0.32152727917794444, 0.2957901763336921, 0.28445289099934223]
+Total training time: 14167.23 seconds
+scaling_factor_value： [[ 3.9211524e-01  2.0183399e-02  9.1825604e-02  2.6853916e-01
+   5.6587112e-01  9.7918429e-04  1.3003239e-01  1.9028859e-01
+   1.1652839e-01  8.6468622e-02 -1.3542840e-01  9.7045921e-02
+   1.9098958e-02  3.1631029e-01  4.0893957e-01  5.7845157e-01
+  -3.6805879e-02 -2.3740652e-01  1.3284628e-01  2.6893482e-01
+   1.4142719e-02  7.0845420e-03 -2.1915379e-01  5.8004975e-01
+   8.0952615e-01  3.1825900e-01  1.0191075e-01  2.5948739e-01
+   3.3568736e-02 -1.8414708e-02  3.5297081e-02  3.6868143e-01
+   4.3562312e-02 -8.3939144e-03  3.5972036e-02  3.1559893e-03
+  -6.7809373e-02  8.2014821e-04 -4.4030603e-02 -7.8148134e-02
+   2.9276463e-01  2.8367609e-01  3.3881712e-01  1.4478000e-01
+   9.6747816e-02  3.4914431e-01  4.7668421e-01  2.7784187e-01
+   1.5058084e-01  1.6788623e-01  2.5295946e-01  7.9342723e-01
+   9.7976930e-02  5.0538588e-01  9.4475573e-01  1.4023589e+00
+  -6.3555348e-01  4.6142247e-02 -2.4554792e-01 -2.0908257e-05
+  -2.4640656e-03 -2.4150289e-03  1.2654104e+00 -2.0908257e-05
+  -5.5863196e-01 -2.0908257e-05 -1.5247802e-01  1.9848648e-01
+  -2.8087096e-03 -9.5351046e-01  1.8670771e+00  1.6205423e+00]]
+start testing...
+Processed 10000 rows
+Processed 20000 rows
+Processed 30000 rows
+Processed 40000 rows
+Processed 50000 rows
+Processed 60000 rows
+Processed 70000 rows
+Processed 80000 rows
+Processed 90000 rows
+Processed 100000 rows
+Processed 110000 rows
+Processed 120000 rows
+Processed 130000 rows
+0 0.9971671388101983 1408 1412
+1 0.8858447488584474 2328 2628
+10 1.0 139 139
+11 0.9836305173925752 3365 3421
+12 1.0 13 13
+13 0.9928571428571429 139 140
+14 1.0 17 17
+15 0.9172077922077922 1130 1232
+16 1.0 309 309
+17 0.9925 397 400
+18 0.8235294117647058 84 102
+19 0.935933147632312 336 359
+2 0.929171668667467 774 833
+20 0.5945485519591142 1745 2935
+21 0.9783080260303688 451 461
+22 0.43333333333333335 13 30
+23 0.926666377553233 21368 23059
+24 0.8908718299035095 10433 11711
+25 0.5072046109510087 176 347
+26 0.0 0 4
+27 0.7 35 50
+28 0.8792792792792793 53680 61050
+3 0.984375 819 832
+4 0.9221587960560457 1777 1927
+5 0.984470060838937 12298 12492
+6 0.9712140175219024 776 799
+7 0.9982352941176471 1697 1700
+8 0.9818694601128123 2437 2482
+9 0.9574468085106383 90 94
+Top-1 accuracy: 0.9027012169982745
+Top-3 accuracy: 0.9939837224572066
+Top-5 accuracy: 0.9986944372337339
+Macro-F1: 0.7485089153029799
+Micro-F1: 0.9027012169982745
+the accuracy on test data:   90.2701 %
+starting retraining
+K= 18 top_k_indices [70 71 55 62 54 24 51 23 15  4 53 46 14  0 31 45 42 25]
+top_k_weights [64 64 16 16 16 64 64 64 64 64 64 64 64 64 64 64 64 64]
+total_weight 240 total_value 7.90967059135437 selected_items [5, 4, 3, 2, 1, 0]
+Packet Algorithm : selected_features_index [24 54 62 55 71 70] 最终选择特征数量： 6
+init data completed!
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/pcapLSTMPacket.py:454: The name tf.variable_scope is deprecated. Please use tf.compat.v1.variable_scope instead.
+
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/pcapLSTMPacket.py:454: The name tf.variable_scope is deprecated. Please use tf.compat.v1.variable_scope instead.
+
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/pcapLSTMPacket.py:454: The name tf.AUTO_REUSE is deprecated. Please use tf.compat.v1.AUTO_REUSE instead.
+
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/pcapLSTMPacket.py:454: The name tf.AUTO_REUSE is deprecated. Please use tf.compat.v1.AUTO_REUSE instead.
+
+2024-08-31 05:15:05.115404: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1618] Found device 0 with properties: 
+name: NVIDIA GeForce RTX 2080 Ti major: 7 minor: 5 memoryClockRate(GHz): 1.65
+pciBusID: 0000:04:00.0
+2024-08-31 05:15:05.115710: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1618] Found device 1 with properties: 
+name: NVIDIA GeForce RTX 2080 Ti major: 7 minor: 5 memoryClockRate(GHz): 1.65
+pciBusID: 0000:83:00.0
+2024-08-31 05:15:05.115815: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcudart.so.10.0
+2024-08-31 05:15:05.115856: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcublas.so.10.0
+2024-08-31 05:15:05.115894: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcufft.so.10.0
+2024-08-31 05:15:05.115930: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcurand.so.10.0
+2024-08-31 05:15:05.115965: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcusolver.so.10.0
+2024-08-31 05:15:05.116000: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcusparse.so.10.0
+2024-08-31 05:15:05.116036: I tensorflow/stream_executor/platform/default/dso_loader.cc:44] Successfully opened dynamic library libcudnn.so.7
+2024-08-31 05:15:05.116904: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1746] Adding visible gpu devices: 0, 1
+2024-08-31 05:15:05.116989: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1159] Device interconnect StreamExecutor with strength 1 edge matrix:
+2024-08-31 05:15:05.117003: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1165]      0 1 
+2024-08-31 05:15:05.117014: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1178] 0:   N N 
+2024-08-31 05:15:05.117023: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1178] 1:   N N 
+2024-08-31 05:15:05.117800: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1304] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 9867 MB memory) -> physical GPU (device: 0, name: NVIDIA GeForce RTX 2080 Ti, pci bus id: 0000:04:00.0, compute capability: 7.5)
+2024-08-31 05:15:05.118084: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1304] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:1 with 9867 MB memory) -> physical GPU (device: 1, name: NVIDIA GeForce RTX 2080 Ti, pci bus id: 0000:83:00.0, compute capability: 7.5)
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/pcapLSTMPacket.py:482: The name tf.train.AdamOptimizer is deprecated. Please use tf.compat.v1.train.AdamOptimizer instead.
+
+WARNING:tensorflow:From /home/xuke/zdh/pcap50/pcapLSTMPacket.py:482: The name tf.train.AdamOptimizer is deprecated. Please use tf.compat.v1.train.AdamOptimizer instead.
+
+start retraining...
+Epoch 1 completed, average loss: 4.877326523875955, duration: 134.02 seconds
+Epoch 2 completed, average loss: 3.07397630235428, duration: 133.75 seconds
+Epoch 3 completed, average loss: 2.578523009373196, duration: 133.86 seconds
+Epoch 4 completed, average loss: 2.2799859164062464, duration: 133.83 seconds
+Epoch 5 completed, average loss: 2.072234641622954, duration: 132.45 seconds
+Epoch 6 completed, average loss: 1.8783792051087533, duration: 123.36 seconds
+Epoch 7 completed, average loss: 1.6794932419250679, duration: 124.00 seconds
+Epoch 8 completed, average loss: 1.481578449094714, duration: 123.06 seconds
+Epoch 9 completed, average loss: 1.346885011545176, duration: 123.66 seconds
+Epoch 10 completed, average loss: 1.2487246481990764, duration: 99.64 seconds
+Epoch 11 completed, average loss: 1.1665741878910347, duration: 94.60 seconds
+Epoch 12 completed, average loss: 1.09647199875799, duration: 94.62 seconds
+Epoch 13 completed, average loss: 1.0358653946738379, duration: 95.00 seconds
+Epoch 14 completed, average loss: 0.9829445818503355, duration: 95.13 seconds
+Epoch 15 completed, average loss: 0.9363547561798025, duration: 95.14 seconds
+Epoch 16 completed, average loss: 0.8949372346072545, duration: 95.00 seconds
+Epoch 17 completed, average loss: 0.8579877256977789, duration: 88.80 seconds
+Epoch 18 completed, average loss: 0.8247426124702534, duration: 86.03 seconds
+Epoch 19 completed, average loss: 0.7946987922941082, duration: 79.17 seconds
+Epoch 20 completed, average loss: 0.7672515596914578, duration: 76.20 seconds
+Epoch 21 completed, average loss: 0.7428218451812588, duration: 75.58 seconds
+Epoch 22 completed, average loss: 0.7185119070626539, duration: 67.82 seconds
+Epoch 23 completed, average loss: 0.6978481899845996, duration: 56.41 seconds
+Epoch 24 completed, average loss: 0.6788015767835595, duration: 52.72 seconds
+count >= 5: 连续10个epoch满足条件 变化不大 相差小于0.03
+start testing...
+Processed 10000 rows
+Processed 20000 rows
+Processed 30000 rows
+Processed 40000 rows
+Processed 50000 rows
+Processed 60000 rows
+Processed 70000 rows
+Processed 80000 rows
+Processed 90000 rows
+Processed 100000 rows
+Processed 110000 rows
+Processed 120000 rows
+Processed 130000 rows
+0 0.9922096317280453 1401 1412
+1 0.8725266362252664 2293 2628
+10 0.9856115107913669 137 139
+11 0.9377375036539024 3208 3421
+12 1.0 13 13
+13 0.9928571428571429 139 140
+14 1.0 17 17
+15 0.8603896103896104 1060 1232
+16 0.9902912621359223 306 309
+17 0.9925 397 400
+18 0.8823529411764706 90 102
+19 0.6629526462395543 238 359
+2 0.8763505402160864 730 833
+20 0.4981260647359455 1462 2935
+21 0.8611713665943601 397 461
+22 0.4 12 30
+23 0.8644347109588447 19933 23059
+24 0.842114251558364 9862 11711
+25 0.3515850144092219 122 347
+26 0.25 1 4
+27 0.6 30 50
+28 0.915954135954136 55919 61050
+3 0.9543269230769231 794 832
+4 0.9351323300467047 1802 1927
+5 0.983749599743836 12289 12492
+6 0.9662077596996246 772 799
+7 0.9923529411764705 1687 1700
+8 0.9693795326349718 2406 2482
+9 0.9468085106382979 89 94
+Top-1 accuracy: 0.8979065186519873
+Top-3 accuracy: 0.9766831070866863
+Top-5 accuracy: 0.9934645512986914
+Macro-F1: 0.6890440903920699
+Micro-F1: 0.8979065186519873

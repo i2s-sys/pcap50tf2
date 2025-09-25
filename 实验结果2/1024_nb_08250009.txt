@@ -1,0 +1,371 @@
+当前脚本的文件名是: pcapTrainResPacket.py
+init data completed!
+create_ResNet start
+create_ResNet end
+Epoch 1 completed, average loss: 2.3292801766507236, duration: 1230.81 seconds
+Epoch 2 completed, average loss: 0.774568277452453, duration: 1064.95 seconds
+Epoch 3 completed, average loss: 0.5175934313969076, duration: 1064.64 seconds
+Epoch 4 completed, average loss: 0.39850560210936525, duration: 1064.55 seconds
+Epoch 5 completed, average loss: 0.28147981313141546, duration: 1062.26 seconds
+Epoch 5, Intersection size: 31
+Epoch 6 completed, average loss: 0.21812002500347114, duration: 1063.42 seconds
+Epoch 6, Intersection size: 34
+Epoch 7 completed, average loss: 0.1683560404060592, duration: 1064.10 seconds
+Epoch 7, Intersection size: 34
+Epoch 8 completed, average loss: 0.14053230279462475, duration: 1063.65 seconds
+Epoch 8, Intersection size: 34
+Epoch 9 completed, average loss: 0.12557310929854246, duration: 1064.94 seconds
+Epoch 9, Intersection size: 34
+Epoch 10 completed, average loss: 0.10850892137336657, duration: 1065.41 seconds
+Epoch 10, Intersection size: 35
+Epoch 11 completed, average loss: 0.0968400884318318, duration: 1063.49 seconds
+Epoch 11, Intersection size: 35
+Epoch 12 completed, average loss: 0.09057847673987816, duration: 1062.17 seconds
+Epoch 12, Intersection size: 36
+Early stopping condition met.
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 13 completed, average loss: 0.08372792059064182, duration: 1064.16 seconds
+Epoch 13, Intersection size: 36
+Early stopping condition met.
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 14 completed, average loss: 0.07522295471125258, duration: 1065.08 seconds
+Epoch 14, Intersection size: 36
+Early stopping condition met.
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 15 completed, average loss: 0.09095641099046423, duration: 1065.14 seconds
+Epoch 15, Intersection size: 35
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 16 completed, average loss: 0.08524956184129255, duration: 1066.03 seconds
+Epoch 16, Intersection size: 35
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 17 completed, average loss: 0.07576822690961635, duration: 1061.35 seconds
+Epoch 17, Intersection size: 35
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 18 completed, average loss: 0.07028249374893608, duration: 1063.66 seconds
+Epoch 18, Intersection size: 35
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 19 completed, average loss: 0.06446249726523182, duration: 1160.93 seconds
+Epoch 19, Intersection size: 36
+Early stopping condition met.
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 20 completed, average loss: 0.06794784404462853, duration: 1194.30 seconds
+Epoch 20, Intersection size: 36
+Early stopping condition met.
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 21 completed, average loss: 0.06108521707307231, duration: 1193.97 seconds
+Epoch 21, Intersection size: 36
+Early stopping condition met.
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 22 completed, average loss: 0.0607004011072949, duration: 1195.01 seconds
+Epoch 22, Intersection size: 36
+Early stopping condition met.
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 23 completed, average loss: 0.06330282492578182, duration: 1193.92 seconds
+Epoch 23, Intersection size: 35
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 24 completed, average loss: 0.07440858812892455, duration: 1194.61 seconds
+Epoch 24, Intersection size: 34
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 25 completed, average loss: 0.07950302331121707, duration: 1194.10 seconds
+Epoch 25, Intersection size: 34
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 26 completed, average loss: 0.07307789965483688, duration: 1195.05 seconds
+Epoch 26, Intersection size: 33
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 27 completed, average loss: 0.07255544108931483, duration: 1193.79 seconds
+Epoch 27, Intersection size: 34
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 28 completed, average loss: 0.0634288377575995, duration: 1195.82 seconds
+Epoch 28, Intersection size: 34
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 29 completed, average loss: 0.06568751067856185, duration: 1194.04 seconds
+Epoch 29, Intersection size: 35
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 30 completed, average loss: 0.06242432000945331, duration: 1192.20 seconds
+Epoch 30, Intersection size: 36
+Early stopping condition met.
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 31 completed, average loss: 0.07362479439651562, duration: 1188.66 seconds
+Epoch 31, Intersection size: 35
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 32 completed, average loss: 0.06665024086270996, duration: 1164.48 seconds
+Epoch 32, Intersection size: 35
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 33 completed, average loss: 0.07250890126023178, duration: 1161.54 seconds
+Epoch 33, Intersection size: 35
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 34 completed, average loss: 0.06445090443501192, duration: 1186.80 seconds
+Epoch 34, Intersection size: 34
+model.earlyStop == True
+0.05 差距的 count >= 5 模型收敛
+Epoch 35 completed, average loss: 0.09591414812284756, duration: 1177.52 seconds
+Epoch 35, Intersection size: 35
+model.earlyStop == True
+Epoch 36 completed, average loss: 0.06810293056562129, duration: 1181.00 seconds
+Epoch 36, Intersection size: 35
+model.earlyStop == True
+Epoch 37 completed, average loss: 0.09068861478124458, duration: 1183.68 seconds
+Epoch 37, Intersection size: 35
+model.earlyStop == True
+Epoch 38 completed, average loss: 0.09840671458247024, duration: 1183.44 seconds
+Epoch 38, Intersection size: 34
+model.earlyStop == True
+Epoch 39 completed, average loss: 0.09825976872729944, duration: 1172.58 seconds
+Epoch 39, Intersection size: 34
+model.earlyStop == True
+Epoch 40 completed, average loss: 0.15474772847611246, duration: 1180.25 seconds
+Epoch 40, Intersection size: 34
+model.earlyStop == True
+Epoch 41 completed, average loss: 0.09588436740263465, duration: 1183.77 seconds
+Epoch 41, Intersection size: 34
+model.earlyStop == True
+Epoch 42 completed, average loss: 0.130868302239994, duration: 1179.35 seconds
+Epoch 42, Intersection size: 34
+model.earlyStop == True
+Epoch 43 completed, average loss: 0.11578894166730051, duration: 1177.97 seconds
+Epoch 43, Intersection size: 35
+model.earlyStop == True
+Epoch 44 completed, average loss: 0.10653097467647385, duration: 1179.21 seconds
+Epoch 44, Intersection size: 35
+model.earlyStop == True
+Epoch 45 completed, average loss: 0.11159565069847034, duration: 1199.30 seconds
+Epoch 45, Intersection size: 35
+model.earlyStop == True
+Epoch 46 completed, average loss: 0.10539302809896972, duration: 1213.33 seconds
+Epoch 46, Intersection size: 35
+model.earlyStop == True
+Epoch 47 completed, average loss: 0.20389074736864454, duration: 1215.87 seconds
+Epoch 47, Intersection size: 34
+model.earlyStop == True
+Epoch 48 completed, average loss: 0.11770552789948403, duration: 1220.43 seconds
+Epoch 48, Intersection size: 35
+model.earlyStop == True
+Epoch 49 completed, average loss: 0.12199563902743697, duration: 1204.52 seconds
+Epoch 49, Intersection size: 35
+model.earlyStop == True
+Epoch 50 completed, average loss: 0.1707958763656969, duration: 1222.65 seconds
+Epoch 50, Intersection size: 35
+model.earlyStop == True
+Epoch 51 completed, average loss: 0.326377946990393, duration: 1216.30 seconds
+Epoch 51, Intersection size: 35
+model.earlyStop == True
+Epoch 52 completed, average loss: 0.173603119727828, duration: 1220.75 seconds
+Epoch 52, Intersection size: 35
+model.earlyStop == True
+Epoch 53 completed, average loss: 0.14914835054353406, duration: 1215.70 seconds
+Epoch 53, Intersection size: 34
+model.earlyStop == True
+Epoch 54 completed, average loss: 0.17730791269627508, duration: 1220.19 seconds
+Epoch 54, Intersection size: 34
+model.earlyStop == True
+Epoch 55 completed, average loss: 0.2849547410780378, duration: 1213.20 seconds
+Epoch 55, Intersection size: 34
+model.earlyStop == True
+Epoch 56 completed, average loss: 0.1929311050547131, duration: 1185.58 seconds
+Epoch 56, Intersection size: 35
+model.earlyStop == True
+Epoch 57 completed, average loss: 0.20791696403459461, duration: 1182.08 seconds
+Epoch 57, Intersection size: 35
+model.earlyStop == True
+Epoch 58 completed, average loss: 0.19992610357973892, duration: 1182.49 seconds
+Epoch 58, Intersection size: 35
+model.earlyStop == True
+Epoch 59 completed, average loss: 0.4027323678119098, duration: 1155.78 seconds
+Epoch 59, Intersection size: 35
+model.earlyStop == True
+Epoch 60 completed, average loss: 0.3800756873972536, duration: 1173.18 seconds
+Epoch 60, Intersection size: 35
+model.earlyStop == True
+Epoch 61 completed, average loss: 0.2897114256229722, duration: 1182.49 seconds
+Epoch 61, Intersection size: 35
+model.earlyStop == True
+Epoch 62 completed, average loss: 0.2321012316671231, duration: 1186.35 seconds
+Epoch 62, Intersection size: 35
+model.earlyStop == True
+Epoch 63 completed, average loss: 0.6365536060721155, duration: 1183.92 seconds
+Epoch 63, Intersection size: 35
+model.earlyStop == True
+Epoch 64 completed, average loss: 0.6386311513848753, duration: 1178.95 seconds
+Epoch 64, Intersection size: 35
+model.earlyStop == True
+Epoch 65 completed, average loss: 0.41695187098696185, duration: 1195.67 seconds
+Epoch 65, Intersection size: 35
+model.earlyStop == True
+Epoch 66 completed, average loss: 0.701707832176388, duration: 1205.26 seconds
+Epoch 66, Intersection size: 35
+model.earlyStop == True
+Epoch 67 completed, average loss: 0.2854748693209662, duration: 1196.86 seconds
+Epoch 67, Intersection size: 35
+model.earlyStop == True
+Epoch 68 completed, average loss: 0.9016658633522571, duration: 1173.69 seconds
+Epoch 68, Intersection size: 35
+model.earlyStop == True
+Epoch 69 completed, average loss: 0.4591464320905369, duration: 1181.71 seconds
+Epoch 69, Intersection size: 35
+model.earlyStop == True
+Epoch 70 completed, average loss: 0.8373167341727857, duration: 1228.75 seconds
+Epoch 70, Intersection size: 35
+model.earlyStop == True
+Epoch 71 completed, average loss: 0.7915635979003182, duration: 1319.16 seconds
+Epoch 71, Intersection size: 35
+model.earlyStop == True
+Epoch 72 completed, average loss: 0.9349880915349051, duration: 1326.04 seconds
+Epoch 72, Intersection size: 35
+model.earlyStop == True
+Epoch 73 completed, average loss: 1.294646888056852, duration: 1325.35 seconds
+Epoch 73, Intersection size: 35
+model.earlyStop == True
+Epoch 74 completed, average loss: 1.0550177323655168, duration: 1235.66 seconds
+Epoch 74, Intersection size: 35
+model.earlyStop == True
+Epoch 75 completed, average loss: 1.7341583130871585, duration: 1263.88 seconds
+Epoch 75, Intersection size: 34
+model.earlyStop == True
+Epoch 76 completed, average loss: 0.49502232012463954, duration: 1265.65 seconds
+Epoch 76, Intersection size: 34
+model.earlyStop == True
+Epoch 77 completed, average loss: 1.1346182318619658, duration: 1262.45 seconds
+Epoch 77, Intersection size: 34
+model.earlyStop == True
+Epoch 78 completed, average loss: 0.707553198697846, duration: 1266.54 seconds
+Epoch 78, Intersection size: 34
+model.earlyStop == True
+Epoch 79 completed, average loss: 0.9686215904641958, duration: 1265.49 seconds
+Epoch 79, Intersection size: 35
+model.earlyStop == True
+Epoch 80 completed, average loss: 0.6620569460998201, duration: 1261.50 seconds
+Epoch 80, Intersection size: 35
+model.earlyStop == True
+Epoch 81 completed, average loss: 1.7321224103203896, duration: 1267.86 seconds
+Epoch 81, Intersection size: 35
+model.earlyStop == True
+Epoch 82 completed, average loss: 0.8240155977551256, duration: 1264.06 seconds
+Epoch 82, Intersection size: 35
+model.earlyStop == True
+Epoch 83 completed, average loss: 0.7966124540303255, duration: 1266.83 seconds
+Epoch 83, Intersection size: 35
+model.earlyStop == True
+Epoch 84 completed, average loss: 1.2091964496856755, duration: 1263.02 seconds
+Epoch 84, Intersection size: 36
+Early stopping condition met.
+model.earlyStop == True
+Epoch 85 completed, average loss: 1.6850004880796612, duration: 1266.27 seconds
+Epoch 85, Intersection size: 35
+model.earlyStop == True
+Epoch 86 completed, average loss: 0.6820875020881798, duration: 1260.87 seconds
+Epoch 86, Intersection size: 35
+model.earlyStop == True
+Epoch 87 completed, average loss: 0.5260988753180024, duration: 1334.18 seconds
+Epoch 87, Intersection size: 34
+model.earlyStop == True
+Epoch 88 completed, average loss: 0.9899356506026253, duration: 1244.05 seconds
+Epoch 88, Intersection size: 34
+model.earlyStop == True
+Epoch 89 completed, average loss: 1.4169736728158904, duration: 1206.40 seconds
+Epoch 89, Intersection size: 33
+model.earlyStop == True
+Epoch 90 completed, average loss: 1.0054738601468094, duration: 1307.01 seconds
+Epoch 90, Intersection size: 33
+model.earlyStop == True
+Epoch 91 completed, average loss: 1.0786469978104165, duration: 1328.59 seconds
+Epoch 91, Intersection size: 34
+model.earlyStop == True
+Epoch 92 completed, average loss: 0.7314455670809541, duration: 1329.42 seconds
+Epoch 92, Intersection size: 34
+model.earlyStop == True
+Epoch 93 completed, average loss: 0.7407852075026994, duration: 1328.01 seconds
+Epoch 93, Intersection size: 34
+model.earlyStop == True
+Epoch 94 completed, average loss: 1.6604260880176924, duration: 1327.36 seconds
+Epoch 94, Intersection size: 34
+model.earlyStop == True
+Epoch 95 completed, average loss: 0.8024436371989337, duration: 1327.77 seconds
+Epoch 95, Intersection size: 35
+model.earlyStop == True
+Epoch 96 completed, average loss: 1.1848413070739507, duration: 1253.29 seconds
+Epoch 96, Intersection size: 35
+model.earlyStop == True
+Epoch 97 completed, average loss: 2.239270027260797, duration: 1178.90 seconds
+Epoch 97, Intersection size: 35
+model.earlyStop == True
+Epoch 98 completed, average loss: 0.7447021725302817, duration: 1370.20 seconds
+Epoch 98, Intersection size: 35
+model.earlyStop == True
+Epoch 99 completed, average loss: 1.1053579049792084, duration: 1367.41 seconds
+Epoch 99, Intersection size: 35
+model.earlyStop == True
+Epoch 100 completed, average loss: 1.0149770208720887, duration: 1350.98 seconds
+Epoch 100, Intersection size: 35
+model.earlyStop == True
+TSMRecord—100 [31, 34, 34, 34, 34, 35, 35, 36, 36, 36, 35, 35, 35, 35, 36, 36, 36, 36, 35, 34, 34, 33, 34, 34, 35, 36, 35, 35, 35, 34, 35, 35, 35, 34, 34, 34, 34, 34, 35, 35, 35, 35, 34, 35, 35, 35, 35, 35, 34, 34, 34, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 34, 34, 34, 34, 35, 35, 35, 35, 35, 36, 35, 35, 34, 34, 33, 33, 34, 34, 34, 34, 35, 35, 35, 35, 35, 35]
+loss_history—100 [2.3292801766507236, 0.774568277452453, 0.5175934313969076, 0.39850560210936525, 0.28147981313141546, 0.21812002500347114, 0.1683560404060592, 0.14053230279462475, 0.12557310929854246, 0.10850892137336657, 0.0968400884318318, 0.09057847673987816, 0.08372792059064182, 0.07522295471125258, 0.09095641099046423, 0.08524956184129255, 0.07576822690961635, 0.07028249374893608, 0.06446249726523182, 0.06794784404462853, 0.06108521707307231, 0.0607004011072949, 0.06330282492578182, 0.07440858812892455, 0.07950302331121707, 0.07307789965483688, 0.07255544108931483, 0.0634288377575995, 0.06568751067856185, 0.06242432000945331, 0.07362479439651562, 0.06665024086270996, 0.07250890126023178, 0.06445090443501192, 0.09591414812284756, 0.06810293056562129, 0.09068861478124458, 0.09840671458247024, 0.09825976872729944, 0.15474772847611246, 0.09588436740263465, 0.130868302239994, 0.11578894166730051, 0.10653097467647385, 0.11159565069847034, 0.10539302809896972, 0.20389074736864454, 0.11770552789948403, 0.12199563902743697, 0.1707958763656969, 0.326377946990393, 0.173603119727828, 0.14914835054353406, 0.17730791269627508, 0.2849547410780378, 0.1929311050547131, 0.20791696403459461, 0.19992610357973892, 0.4027323678119098, 0.3800756873972536, 0.2897114256229722, 0.2321012316671231, 0.6365536060721155, 0.6386311513848753, 0.41695187098696185, 0.701707832176388, 0.2854748693209662, 0.9016658633522571, 0.4591464320905369, 0.8373167341727857, 0.7915635979003182, 0.9349880915349051, 1.294646888056852, 1.0550177323655168, 1.7341583130871585, 0.49502232012463954, 1.1346182318619658, 0.707553198697846, 0.9686215904641958, 0.6620569460998201, 1.7321224103203896, 0.8240155977551256, 0.7966124540303255, 1.2091964496856755, 1.6850004880796612, 0.6820875020881798, 0.5260988753180024, 0.9899356506026253, 1.4169736728158904, 1.0054738601468094, 1.0786469978104165, 0.7314455670809541, 0.7407852075026994, 1.6604260880176924, 0.8024436371989337, 1.1848413070739507, 2.239270027260797, 0.7447021725302817, 1.1053579049792084, 1.0149770208720887]2024-08-26 09:30:51.764836: W tensorflow/core/framework/op_kernel.cc:1763] OP_REQUIRES failed at save_restore_v2_ops.cc:135 : Resource exhausted: model/model_202408250010/model.ckpt.data-00000-of-00001.tempstate16429168596386923034; No space left on device
+
+Total training time: 119938.77 seconds
+Traceback (most recent call last):
+  File "/home/xuke/anaconda3/envs/pcaptf2/lib/python3.7/site-packages/tensorflow/python/client/session.py", line 1375, in _do_call
+    return fn(*args)
+  File "/home/xuke/anaconda3/envs/pcaptf2/lib/python3.7/site-packages/tensorflow/python/client/session.py", line 1360, in _run_fn
+    target_list, run_metadata)
+  File "/home/xuke/anaconda3/envs/pcaptf2/lib/python3.7/site-packages/tensorflow/python/client/session.py", line 1453, in _call_tf_sessionrun
+    run_metadata)
+tensorflow.python.framework.errors_impl.ResourceExhaustedError: 2 root error(s) found.
+  (0) Resource exhausted: model/model_202408250010/model.ckpt.data-00000-of-00001.tempstate16429168596386923034; No space left on device
+	 [[{{node save_1/SaveV2}}]]
+Hint: If you want to see a list of allocated tensors when OOM happens, add report_tensor_allocations_upon_oom to RunOptions for current allocation info.
+
+	 [[save_1/SaveV2/_2954]]
+Hint: If you want to see a list of allocated tensors when OOM happens, add report_tensor_allocations_upon_oom to RunOptions for current allocation info.
+
+  (1) Resource exhausted: model/model_202408250010/model.ckpt.data-00000-of-00001.tempstate16429168596386923034; No space left on device
+	 [[{{node save_1/SaveV2}}]]
+Hint: If you want to see a list of allocated tensors when OOM happens, add report_tensor_allocations_upon_oom to RunOptions for current allocation info.
+
+0 successful operations.
+0 derived errors ignored.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "pcapTrainResPacket.py", line 143, in <module>
+    saver.save(sess, model_path)
+  File "/home/xuke/anaconda3/envs/pcaptf2/lib/python3.7/site-packages/tensorflow/python/training/saver.py", line 1184, in save
+    {self.saver_def.filename_tensor_name: checkpoint_file})
+  File "/home/xuke/anaconda3/envs/pcaptf2/lib/python3.7/site-packages/tensorflow/python/client/session.py", line 968, in run
+    run_metadata_ptr)
+  File "/home/xuke/anaconda3/envs/pcaptf2/lib/python3.7/site-packages/tensorflow/python/client/session.py", line 1191, in _run
+    feed_dict_tensor, options, run_metadata)
+  File "/home/xuke/anaconda3/envs/pcaptf2/lib/python3.7/site-packages/tensorflow/python/client/session.py", line 1369, in _do_run
+    run_metadata)
+  File "/home/xuke/anaconda3/envs/pcaptf2/lib/python3.7/site-packages/tensorflow/python/client/session.py", line 1394, in _do_call
+    raise type(e)(node_def, op, message)
+tensorflow.python.framework.errors_impl.ResourceExhaustedError: 2 root error(s) found.
+  (0) Resource exhausted: model/model_202408250010/model.ckpt.data-00000-of-00001.tempstate16429168596386923034; No space left on device
+	 [[node save_1/SaveV2 (defined at pcapTrainResPacket.py:110) ]]
+Hint: If you want to see a list of allocated tensors when OOM happens, add report_tensor_allocations_upon_oom to RunOptions for current allocation info.
+
+	 [[save_1/SaveV2/_2954]]
+Hint: If you want to see a list of allocated tensors when OOM happens, add report_tensor_allocations_upon_oom to RunOptions for current allocation info.
+
+  (1) Resource exhausted: model/model_202408250010/model.ckpt.data-00000-of-00001.tempstate16429168596386
